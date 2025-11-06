@@ -61,6 +61,6 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ---
 
-**So Long** • Projeto 42 São Paulo • Desenvolvido com 💙
+**Libft** • Projeto 42 São Paulo • Desenvolvido com 💙
 
 </div>

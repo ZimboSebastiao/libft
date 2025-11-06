@@ -2,17 +2,12 @@
 
 <div align="center">
 
-<div align="center">
-
 ![So Long](https://img.shields.io/badge/42-São_Paulo-0056D2?style=for-the-badge&logo=42&logoColor=white)
 ![Language](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![License](https://img.shields.io/badge/License-MIT-32CD32?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Progress-success?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge)
 
-</div>
-
-<div align="center">
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/ZimboSebastiao/libft?style=flat-square&color=0056D2)
 ![GitHub last commit](https://img.shields.io/github/last-commit/ZimboSebastiao/libft?style=flat-square&color=32CD32)
@@ -20,27 +15,28 @@
 
 </div>
 
-</div>
 
-<div align="center">
 
 ## Sobre o Projeto
 
 Libft, ou Library Fundamental Teaching, é uma recriação das funções padrão da Linguagem C, desenvolvida por mim durante meus estudos em Engenharia de Software na escola 42 São Paulo. Além das funções padrão da linguagem C, serão incluídas algumas outras funções adicionais conforme minha necessidade durante minha formação na 42 São Paulo.
 
-</div>
+Aqui está o sumário formatado de forma organizada e visualmente atraente:
 
-<br>
-<br>
 
-<!-- Divisor -->
+## Sumário
+
+
+**[ft_isalpha](#ft_isalpha)**
+
+
 <div align="center">
   
 ---
   
 </div>
 
-<!-- Footer -->
+
 <div align="center">
 
 ### 📞 Contato
